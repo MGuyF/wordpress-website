@@ -1,0 +1,24 @@
+# Ignore everything by default
+*
+
+# Allow portfolio documentation
+!/.gitignore
+!/README.md
+
+!/docs/
+!/docs/**
+
+!/screenshots/
+!/screenshots/**
+
+# Sensitive files
+wp-config.php
+.env
+.env.*
+*.sql
+*.sql.gz
+*.wpress
+*.zip
+*.bak
+*.backup
+*.log
