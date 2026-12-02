@@ -9,6 +9,38 @@ This project was developed as part of a practical website creation training init
 
 The project provided an opportunity to apply technical skills in a real website-building workflow while sharing practical knowledge with others.
 
+
+## Project Demonstration
+
+<div align="center">
+
+### See the Website in Action
+
+A guided walkthrough of the WordPress website, from administration and page building to visual customization and the final result.
+
+<a href="https://drive.google.com/file/d/1hDQUTgcOtlO_9zuggSQqQbQ6xbqnNgtP/view?usp=drive_link">
+  <img src="screenshots/video-thumbnail.png" alt="WordPress Website Homepage — Video Preview" width="650">
+</a>
+
+**WordPress · Elementor · Astra**
+
+| Duration | Video format | Resolution |
+|:---:|:---:|:---:|
+| 8 min 52 sec | MP4 | 1364 × 768 |
+
+<br>
+
+<a href="https://drive.google.com/file/d/1hDQUTgcOtlO_9zuggSQqQbQ6xbqnNgtP/view?usp=drive_link">
+  <strong>▶ WATCH THE FULL DEMONSTRATION</strong>
+</a>
+
+<br>
+
+<sub>Created by Guy Fleury MANIRAKIZA</sub>
+
+</div>
+
+
 ## Website Preview
 
 ### Homepage
